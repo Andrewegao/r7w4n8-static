@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "revision": 1797474825,
-  "generatedAt": "2026-12-17T00:19:06Z",
+  "revision": 1797481466,
+  "generatedAt": "2026-12-17T04:24:26Z",
   "config": {
     "adEvery": 5,
     "alertsEnabled": false
@@ -56,8 +56,8 @@
       "listingKind": "study",
       "deadline": null,
       "dateAdded": "2026-12-15",
-      "checkedAt": "2026-12-17T00:19:06Z",
-      "expiresAt": "2026-12-20T00:19:06Z",
+      "checkedAt": "2026-12-17T04:24:26Z",
+      "expiresAt": "2026-12-20T04:24:26Z",
       "durationVaries": false,
       "metros": [],
       "sessionTimezone": null,
@@ -99,8 +99,8 @@
       "listingKind": "study",
       "deadline": null,
       "dateAdded": "2026-12-15",
-      "checkedAt": "2026-12-17T00:19:06Z",
-      "expiresAt": "2026-12-20T00:19:06Z",
+      "checkedAt": "2026-12-17T04:24:26Z",
+      "expiresAt": "2026-12-20T04:24:26Z",
       "durationVaries": false,
       "metros": [],
       "sessionTimezone": null,
@@ -142,8 +142,8 @@
       "listingKind": "study",
       "deadline": null,
       "dateAdded": "2026-12-15",
-      "checkedAt": "2026-12-17T00:19:06Z",
-      "expiresAt": "2026-12-20T00:19:06Z",
+      "checkedAt": "2026-12-17T04:24:26Z",
+      "expiresAt": "2026-12-20T04:24:26Z",
       "durationVaries": false,
       "metros": [],
       "sessionTimezone": null,
@@ -186,8 +186,8 @@
       "listingKind": "study",
       "deadline": null,
       "dateAdded": "2026-12-15",
-      "checkedAt": "2026-12-17T00:19:06Z",
-      "expiresAt": "2026-12-20T00:19:06Z",
+      "checkedAt": "2026-12-17T04:24:26Z",
+      "expiresAt": "2026-12-20T04:24:26Z",
       "durationVaries": false,
       "metros": [
         "chicago",
@@ -231,8 +231,8 @@
       "listingKind": "study",
       "deadline": null,
       "dateAdded": "2026-12-15",
-      "checkedAt": "2026-12-17T00:19:06Z",
-      "expiresAt": "2026-12-20T00:19:06Z",
+      "checkedAt": "2026-12-17T04:24:26Z",
+      "expiresAt": "2026-12-20T04:24:26Z",
       "durationVaries": false,
       "metros": [
         "raleigh",
@@ -279,8 +279,8 @@
       "listingKind": "study",
       "deadline": null,
       "dateAdded": "2026-12-15",
-      "checkedAt": "2026-12-17T00:19:06Z",
-      "expiresAt": "2026-12-20T00:19:06Z",
+      "checkedAt": "2026-12-17T04:24:26Z",
+      "expiresAt": "2026-12-20T04:24:26Z",
       "durationVaries": false,
       "metros": [],
       "sessionTimezone": null,
@@ -322,8 +322,8 @@
       "listingKind": "study",
       "deadline": null,
       "dateAdded": "2026-12-15",
-      "checkedAt": "2026-12-17T00:19:06Z",
-      "expiresAt": "2026-12-20T00:19:06Z",
+      "checkedAt": "2026-12-17T04:24:26Z",
+      "expiresAt": "2026-12-20T04:24:26Z",
       "durationVaries": false,
       "metros": [],
       "sessionTimezone": null,
@@ -365,8 +365,8 @@
       "listingKind": "study",
       "deadline": null,
       "dateAdded": "2026-12-15",
-      "checkedAt": "2026-12-17T00:19:06Z",
-      "expiresAt": "2026-12-20T00:19:06Z",
+      "checkedAt": "2026-12-17T04:24:26Z",
+      "expiresAt": "2026-12-20T04:24:26Z",
       "durationVaries": false,
       "metros": [
         "chicago",
@@ -419,7 +419,9 @@
       "sessionTimezone": null,
       "paymentDays": 9,
       "sensitive": false,
-      "source": "manual"
+      "source": "manual",
+      "imageURL": "https://raw.githubusercontent.com/Andrewegao/r7w4n8-static/main/images/respondent-panel-7b550d7b2a.jpg",
+      "logoURL": "https://raw.githubusercontent.com/Andrewegao/r7w4n8-static/main/logos/respondent-0cca0d15d6.png"
     },
     {
       "id": "prolific-online-studies",
@@ -459,7 +461,9 @@
       "sessionTimezone": null,
       "paymentDays": null,
       "sensitive": false,
-      "source": "manual"
+      "source": "manual",
+      "imageURL": "https://raw.githubusercontent.com/Andrewegao/r7w4n8-static/main/images/prolific-online-studies-d42b096578.jpg",
+      "logoURL": "https://raw.githubusercontent.com/Andrewegao/r7w4n8-static/main/logos/prolific-63c4ecc0ff.png"
     },
     {
       "id": "usertesting-contributor-network",
@@ -501,7 +505,9 @@
       "paymentDays": 14,
       "sensitive": false,
       "source": "manual",
-      "subject": "tech"
+      "subject": "tech",
+      "imageURL": "https://raw.githubusercontent.com/Andrewegao/r7w4n8-static/main/images/usertesting-contributor-network-dea14b1ceb.jpg",
+      "logoURL": "https://raw.githubusercontent.com/Andrewegao/r7w4n8-static/main/logos/usertesting-584b5637b4.png"
     },
     {
       "id": "dscout-scout-panel",
@@ -541,7 +547,9 @@
       "sessionTimezone": null,
       "paymentDays": null,
       "sensitive": false,
-      "source": "manual"
+      "source": "manual",
+      "imageURL": "https://raw.githubusercontent.com/Andrewegao/r7w4n8-static/main/images/dscout-scout-panel-ba85b950e5.jpg",
+      "logoURL": "https://raw.githubusercontent.com/Andrewegao/r7w4n8-static/main/logos/dscout-7ee95c1475.png"
     },
     {
       "id": "playtestcloud-playtester",
@@ -583,7 +591,9 @@
       "paymentDays": 3,
       "sensitive": false,
       "source": "manual",
-      "subject": "games"
+      "subject": "games",
+      "imageURL": "https://raw.githubusercontent.com/Andrewegao/r7w4n8-static/main/images/playtestcloud-playtester-e32a22e9ba.jpg",
+      "logoURL": "https://raw.githubusercontent.com/Andrewegao/r7w4n8-static/main/logos/playtestcloud-0f3d261600.png"
     },
     {
       "id": "ascendancy-research-twin-cities",
@@ -624,7 +634,8 @@
       "sessionTimezone": null,
       "paymentDays": null,
       "sensitive": false,
-      "source": "manual"
+      "source": "manual",
+      "imageURL": "https://raw.githubusercontent.com/Andrewegao/r7w4n8-static/main/images/ascendancy-research-twin-cities-4e06df3db7.jpg"
     },
     {
       "id": "google-user-research",
@@ -665,7 +676,9 @@
       "paymentDays": null,
       "sensitive": false,
       "source": "manual",
-      "subject": "tech"
+      "subject": "tech",
+      "imageURL": "https://raw.githubusercontent.com/Andrewegao/r7w4n8-static/main/images/google-user-research-fa46a85bf5.jpg",
+      "logoURL": "https://raw.githubusercontent.com/Andrewegao/r7w4n8-static/main/logos/google-2b541fb2a0.png"
     },
     {
       "id": "xbox-research",
@@ -709,7 +722,9 @@
       "paymentDays": null,
       "sensitive": false,
       "source": "manual",
-      "subject": "games"
+      "subject": "games",
+      "imageURL": "https://raw.githubusercontent.com/Andrewegao/r7w4n8-static/main/images/xbox-research-4dcab643ea.jpg",
+      "logoURL": "https://raw.githubusercontent.com/Andrewegao/r7w4n8-static/main/logos/microsoft-xbox-research-d54ffb43f7.png"
     },
     {
       "id": "fieldwork-participant-community",
@@ -752,7 +767,9 @@
       "sessionTimezone": null,
       "paymentDays": 14,
       "sensitive": false,
-      "source": "manual"
+      "source": "manual",
+      "imageURL": "https://raw.githubusercontent.com/Andrewegao/r7w4n8-static/main/images/fieldwork-participant-community-48cbbc3ab6.jpg",
+      "logoURL": "https://raw.githubusercontent.com/Andrewegao/r7w4n8-static/main/logos/fieldwork-46e17582f0.png"
     },
     {
       "id": "fsi-choosing-an-mba-program-0444",
@@ -4526,8 +4543,8 @@
       "listingKind": "study",
       "deadline": null,
       "dateAdded": "2026-12-17",
-      "checkedAt": "2026-12-17T00:19:06Z",
-      "expiresAt": "2026-12-20T00:19:06Z",
+      "checkedAt": "2026-12-17T04:24:26Z",
+      "expiresAt": "2026-12-20T04:24:26Z",
       "durationVaries": false,
       "metros": [
         "raleigh",
@@ -4570,8 +4587,8 @@
       "listingKind": "study",
       "deadline": null,
       "dateAdded": "2026-12-17",
-      "checkedAt": "2026-12-17T00:19:06Z",
-      "expiresAt": "2026-12-20T00:19:06Z",
+      "checkedAt": "2026-12-17T04:24:26Z",
+      "expiresAt": "2026-12-20T04:24:26Z",
       "durationVaries": false,
       "metros": [
         "raleigh",
@@ -4612,8 +4629,8 @@
       "listingKind": "study",
       "deadline": null,
       "dateAdded": "2026-12-17",
-      "checkedAt": "2026-12-17T00:19:06Z",
-      "expiresAt": "2026-12-20T00:19:06Z",
+      "checkedAt": "2026-12-17T04:24:26Z",
+      "expiresAt": "2026-12-20T04:24:26Z",
       "durationVaries": false,
       "metros": [],
       "sessionTimezone": null,
@@ -4653,8 +4670,8 @@
       "listingKind": "study",
       "deadline": null,
       "dateAdded": "2026-12-17",
-      "checkedAt": "2026-12-17T00:19:06Z",
-      "expiresAt": "2026-12-20T00:19:06Z",
+      "checkedAt": "2026-12-17T04:24:26Z",
+      "expiresAt": "2026-12-20T04:24:26Z",
       "durationVaries": false,
       "metros": [],
       "sessionTimezone": null,
@@ -4691,8 +4708,8 @@
       "listingKind": "study",
       "deadline": null,
       "dateAdded": "2026-12-17",
-      "checkedAt": "2026-12-17T00:19:06Z",
-      "expiresAt": "2026-12-20T00:19:06Z",
+      "checkedAt": "2026-12-17T04:24:26Z",
+      "expiresAt": "2026-12-20T04:24:26Z",
       "durationVaries": false,
       "metros": [],
       "sessionTimezone": null,
@@ -4731,8 +4748,8 @@
       "listingKind": "study",
       "deadline": null,
       "dateAdded": "2026-12-17",
-      "checkedAt": "2026-12-17T00:19:06Z",
-      "expiresAt": "2026-12-20T00:19:06Z",
+      "checkedAt": "2026-12-17T04:24:26Z",
+      "expiresAt": "2026-12-20T04:24:26Z",
       "durationVaries": false,
       "metros": [
         "raleigh",
@@ -4776,8 +4793,8 @@
       "listingKind": "study",
       "deadline": null,
       "dateAdded": "2026-12-17",
-      "checkedAt": "2026-12-17T00:19:06Z",
-      "expiresAt": "2026-12-20T00:19:06Z",
+      "checkedAt": "2026-12-17T04:24:26Z",
+      "expiresAt": "2026-12-20T04:24:26Z",
       "durationVaries": false,
       "metros": [],
       "sessionTimezone": null,
@@ -4814,8 +4831,8 @@
       "listingKind": "study",
       "deadline": null,
       "dateAdded": "2026-12-17",
-      "checkedAt": "2026-12-17T00:19:06Z",
-      "expiresAt": "2026-12-20T00:19:06Z",
+      "checkedAt": "2026-12-17T04:24:26Z",
+      "expiresAt": "2026-12-20T04:24:26Z",
       "durationVaries": false,
       "metros": [],
       "sessionTimezone": null,
@@ -4854,8 +4871,8 @@
       "listingKind": "study",
       "deadline": null,
       "dateAdded": "2026-12-17",
-      "checkedAt": "2026-12-17T00:19:06Z",
-      "expiresAt": "2026-12-20T00:19:06Z",
+      "checkedAt": "2026-12-17T04:24:26Z",
+      "expiresAt": "2026-12-20T04:24:26Z",
       "durationVaries": false,
       "metros": [],
       "sessionTimezone": null,
@@ -4893,8 +4910,8 @@
       "listingKind": "study",
       "deadline": null,
       "dateAdded": "2026-12-17",
-      "checkedAt": "2026-12-17T00:19:06Z",
-      "expiresAt": "2026-12-20T00:19:06Z",
+      "checkedAt": "2026-12-17T04:24:26Z",
+      "expiresAt": "2026-12-20T04:24:26Z",
       "durationVaries": false,
       "metros": [
         "charlotte",
@@ -4934,8 +4951,8 @@
       "listingKind": "study",
       "deadline": null,
       "dateAdded": "2026-12-17",
-      "checkedAt": "2026-12-17T00:19:06Z",
-      "expiresAt": "2026-12-20T00:19:06Z",
+      "checkedAt": "2026-12-17T04:24:26Z",
+      "expiresAt": "2026-12-20T04:24:26Z",
       "durationVaries": false,
       "metros": [],
       "sessionTimezone": null,
@@ -4972,8 +4989,8 @@
       "listingKind": "study",
       "deadline": null,
       "dateAdded": "2026-12-17",
-      "checkedAt": "2026-12-17T00:19:06Z",
-      "expiresAt": "2026-12-20T00:19:06Z",
+      "checkedAt": "2026-12-17T04:24:26Z",
+      "expiresAt": "2026-12-20T04:24:26Z",
       "durationVaries": false,
       "metros": [],
       "sessionTimezone": null,
@@ -5010,8 +5027,8 @@
       "listingKind": "study",
       "deadline": null,
       "dateAdded": "2026-12-17",
-      "checkedAt": "2026-12-17T00:19:06Z",
-      "expiresAt": "2026-12-20T00:19:06Z",
+      "checkedAt": "2026-12-17T04:24:26Z",
+      "expiresAt": "2026-12-20T04:24:26Z",
       "durationVaries": false,
       "metros": [
         "raleigh",
@@ -5051,8 +5068,8 @@
       "listingKind": "study",
       "deadline": null,
       "dateAdded": "2026-12-17",
-      "checkedAt": "2026-12-17T00:19:06Z",
-      "expiresAt": "2026-12-20T00:19:06Z",
+      "checkedAt": "2026-12-17T04:24:26Z",
+      "expiresAt": "2026-12-20T04:24:26Z",
       "durationVaries": false,
       "metros": [],
       "sessionTimezone": null,
@@ -5089,8 +5106,8 @@
       "listingKind": "study",
       "deadline": null,
       "dateAdded": "2026-12-17",
-      "checkedAt": "2026-12-17T00:19:06Z",
-      "expiresAt": "2026-12-20T00:19:06Z",
+      "checkedAt": "2026-12-17T04:24:26Z",
+      "expiresAt": "2026-12-20T04:24:26Z",
       "durationVaries": false,
       "metros": [],
       "sessionTimezone": null,
@@ -5127,8 +5144,8 @@
       "listingKind": "study",
       "deadline": null,
       "dateAdded": "2026-12-17",
-      "checkedAt": "2026-12-17T00:19:06Z",
-      "expiresAt": "2026-12-20T00:19:06Z",
+      "checkedAt": "2026-12-17T04:24:26Z",
+      "expiresAt": "2026-12-20T04:24:26Z",
       "durationVaries": false,
       "metros": [],
       "sessionTimezone": null,
@@ -5163,8 +5180,8 @@
       "listingKind": "study",
       "deadline": null,
       "dateAdded": "2026-12-17",
-      "checkedAt": "2026-12-17T00:19:06Z",
-      "expiresAt": "2026-12-20T00:19:06Z",
+      "checkedAt": "2026-12-17T04:24:26Z",
+      "expiresAt": "2026-12-20T04:24:26Z",
       "durationVaries": false,
       "metros": [],
       "sessionTimezone": null,
@@ -5173,6 +5190,7 @@
       "source": "le-research",
       "payIsBracket": false,
       "subject": "life",
+      "imageURL": "https://raw.githubusercontent.com/Andrewegao/r7w4n8-static/main/images/le-fdb5d7b8-f4caeaebb7.jpg",
       "logoURL": "https://raw.githubusercontent.com/Andrewegao/r7w4n8-static/main/logos/l-e-research-5d9924c03a.png"
     },
     {
@@ -5198,8 +5216,8 @@
       "listingKind": "study",
       "deadline": null,
       "dateAdded": "2026-12-17",
-      "checkedAt": "2026-12-17T00:19:06Z",
-      "expiresAt": "2026-12-20T00:19:06Z",
+      "checkedAt": "2026-12-17T04:24:26Z",
+      "expiresAt": "2026-12-20T04:24:26Z",
       "durationVaries": false,
       "metros": [],
       "sessionTimezone": null,
@@ -5210,6 +5228,7 @@
       "subject": "life",
       "sessionDates": "December",
       "lastSession": "2026-12-31",
+      "imageURL": "https://raw.githubusercontent.com/Andrewegao/r7w4n8-static/main/images/le-8efef2c0-fe97dbda89.jpg",
       "logoURL": "https://raw.githubusercontent.com/Andrewegao/r7w4n8-static/main/logos/l-e-research-5d9924c03a.png"
     },
     {
@@ -5235,8 +5254,8 @@
       "listingKind": "study",
       "deadline": null,
       "dateAdded": "2026-12-17",
-      "checkedAt": "2026-12-17T00:19:06Z",
-      "expiresAt": "2026-12-20T00:19:06Z",
+      "checkedAt": "2026-12-17T04:24:26Z",
+      "expiresAt": "2026-12-20T04:24:26Z",
       "durationVaries": false,
       "metros": [],
       "sessionTimezone": null,
@@ -5245,6 +5264,7 @@
       "source": "le-research",
       "payIsBracket": true,
       "subject": "tech",
+      "imageURL": "https://raw.githubusercontent.com/Andrewegao/r7w4n8-static/main/images/le-f2caa76c-b21b3e656e.jpg",
       "logoURL": "https://raw.githubusercontent.com/Andrewegao/r7w4n8-static/main/logos/l-e-research-5d9924c03a.png"
     },
     {
@@ -5270,8 +5290,8 @@
       "listingKind": "study",
       "deadline": null,
       "dateAdded": "2026-12-17",
-      "checkedAt": "2026-12-17T00:19:06Z",
-      "expiresAt": "2026-12-20T00:19:06Z",
+      "checkedAt": "2026-12-17T04:24:26Z",
+      "expiresAt": "2026-12-20T04:24:26Z",
       "durationVaries": false,
       "metros": [],
       "sessionTimezone": null,
@@ -5280,6 +5300,7 @@
       "source": "le-research",
       "payIsBracket": false,
       "subject": "games",
+      "imageURL": "https://raw.githubusercontent.com/Andrewegao/r7w4n8-static/main/images/le-c85df910-3dcba4a418.jpg",
       "logoURL": "https://raw.githubusercontent.com/Andrewegao/r7w4n8-static/main/logos/l-e-research-5d9924c03a.png"
     },
     {
@@ -5305,8 +5326,8 @@
       "listingKind": "study",
       "deadline": null,
       "dateAdded": "2026-12-17",
-      "checkedAt": "2026-12-17T00:19:06Z",
-      "expiresAt": "2026-12-20T00:19:06Z",
+      "checkedAt": "2026-12-17T04:24:26Z",
+      "expiresAt": "2026-12-20T04:24:26Z",
       "durationVaries": false,
       "metros": [
         "los-angeles",
@@ -5318,6 +5339,7 @@
       "source": "le-research",
       "payIsBracket": false,
       "subject": "life",
+      "imageURL": "https://raw.githubusercontent.com/Andrewegao/r7w4n8-static/main/images/le-d5cf3fc0-5026ee1e97.jpg",
       "logoURL": "https://raw.githubusercontent.com/Andrewegao/r7w4n8-static/main/logos/l-e-research-5d9924c03a.png"
     },
     {
@@ -5343,8 +5365,8 @@
       "listingKind": "study",
       "deadline": null,
       "dateAdded": "2026-12-17",
-      "checkedAt": "2026-12-17T00:19:06Z",
-      "expiresAt": "2026-12-20T00:19:06Z",
+      "checkedAt": "2026-12-17T04:24:26Z",
+      "expiresAt": "2026-12-20T04:24:26Z",
       "durationVaries": false,
       "metros": [],
       "sessionTimezone": null,
@@ -5353,6 +5375,7 @@
       "source": "le-research",
       "payIsBracket": false,
       "subject": "work",
+      "imageURL": "https://raw.githubusercontent.com/Andrewegao/r7w4n8-static/main/images/le-5c5cd976-26bd882cd8.jpg",
       "logoURL": "https://raw.githubusercontent.com/Andrewegao/r7w4n8-static/main/logos/l-e-research-5d9924c03a.png"
     },
     {
@@ -5378,8 +5401,8 @@
       "listingKind": "study",
       "deadline": null,
       "dateAdded": "2026-12-17",
-      "checkedAt": "2026-12-17T00:19:06Z",
-      "expiresAt": "2026-12-20T00:19:06Z",
+      "checkedAt": "2026-12-17T04:24:26Z",
+      "expiresAt": "2026-12-20T04:24:26Z",
       "durationVaries": false,
       "metros": [],
       "sessionTimezone": null,
@@ -5388,6 +5411,7 @@
       "source": "le-research",
       "payIsBracket": false,
       "subject": "home",
+      "imageURL": "https://raw.githubusercontent.com/Andrewegao/r7w4n8-static/main/images/le-773fe7d1-deca85e958.jpg",
       "logoURL": "https://raw.githubusercontent.com/Andrewegao/r7w4n8-static/main/logos/l-e-research-5d9924c03a.png"
     },
     {
@@ -5413,8 +5437,8 @@
       "listingKind": "study",
       "deadline": null,
       "dateAdded": "2026-12-17",
-      "checkedAt": "2026-12-17T00:19:06Z",
-      "expiresAt": "2026-12-20T00:19:06Z",
+      "checkedAt": "2026-12-17T04:24:26Z",
+      "expiresAt": "2026-12-20T04:24:26Z",
       "durationVaries": false,
       "metros": [
         "tampa",
@@ -5426,6 +5450,7 @@
       "source": "le-research",
       "payIsBracket": false,
       "subject": "shopping",
+      "imageURL": "https://raw.githubusercontent.com/Andrewegao/r7w4n8-static/main/images/le-e551da8e-e3cd0b4a66.jpg",
       "logoURL": "https://raw.githubusercontent.com/Andrewegao/r7w4n8-static/main/logos/l-e-research-5d9924c03a.png"
     },
     {
@@ -5451,8 +5476,8 @@
       "listingKind": "study",
       "deadline": null,
       "dateAdded": "2026-12-17",
-      "checkedAt": "2026-12-17T00:19:06Z",
-      "expiresAt": "2026-12-20T00:19:06Z",
+      "checkedAt": "2026-12-17T04:24:26Z",
+      "expiresAt": "2026-12-20T04:24:26Z",
       "durationVaries": false,
       "metros": [],
       "sessionTimezone": null,
@@ -5461,6 +5486,7 @@
       "source": "le-research",
       "payIsBracket": true,
       "subject": "money",
+      "imageURL": "https://raw.githubusercontent.com/Andrewegao/r7w4n8-static/main/images/le-2cf4f14a-3769a47363.jpg",
       "logoURL": "https://raw.githubusercontent.com/Andrewegao/r7w4n8-static/main/logos/l-e-research-5d9924c03a.png"
     },
     {
@@ -5486,8 +5512,8 @@
       "listingKind": "study",
       "deadline": null,
       "dateAdded": "2026-12-17",
-      "checkedAt": "2026-12-17T00:19:06Z",
-      "expiresAt": "2026-12-20T00:19:06Z",
+      "checkedAt": "2026-12-17T04:24:26Z",
+      "expiresAt": "2026-12-20T04:24:26Z",
       "durationVaries": false,
       "metros": [
         "chicago",
@@ -5499,6 +5525,7 @@
       "source": "le-research",
       "payIsBracket": true,
       "subject": "life",
+      "imageURL": "https://raw.githubusercontent.com/Andrewegao/r7w4n8-static/main/images/le-25705313-f474fffbe2.jpg",
       "logoURL": "https://raw.githubusercontent.com/Andrewegao/r7w4n8-static/main/logos/l-e-research-5d9924c03a.png"
     },
     {
@@ -5524,8 +5551,8 @@
       "listingKind": "study",
       "deadline": null,
       "dateAdded": "2026-12-17",
-      "checkedAt": "2026-12-17T00:19:06Z",
-      "expiresAt": "2026-12-20T00:19:06Z",
+      "checkedAt": "2026-12-17T04:24:26Z",
+      "expiresAt": "2026-12-20T04:24:26Z",
       "durationVaries": false,
       "metros": [
         "los-angeles",
@@ -5539,6 +5566,7 @@
       "source": "le-research",
       "payIsBracket": false,
       "subject": "life",
+      "imageURL": "https://raw.githubusercontent.com/Andrewegao/r7w4n8-static/main/images/le-51145dee-7bfe01d88c.jpg",
       "logoURL": "https://raw.githubusercontent.com/Andrewegao/r7w4n8-static/main/logos/l-e-research-5d9924c03a.png"
     },
     {
@@ -5564,8 +5592,8 @@
       "listingKind": "study",
       "deadline": null,
       "dateAdded": "2026-12-17",
-      "checkedAt": "2026-12-17T00:19:06Z",
-      "expiresAt": "2026-12-20T00:19:06Z",
+      "checkedAt": "2026-12-17T04:24:26Z",
+      "expiresAt": "2026-12-20T04:24:26Z",
       "durationVaries": false,
       "metros": [],
       "sessionTimezone": null,
@@ -5574,6 +5602,7 @@
       "source": "le-research",
       "payIsBracket": false,
       "subject": "life",
+      "imageURL": "https://raw.githubusercontent.com/Andrewegao/r7w4n8-static/main/images/le-a3fff0f1-659f8dd13c.jpg",
       "logoURL": "https://raw.githubusercontent.com/Andrewegao/r7w4n8-static/main/logos/l-e-research-5d9924c03a.png"
     },
     {
@@ -5599,8 +5628,8 @@
       "listingKind": "study",
       "deadline": null,
       "dateAdded": "2026-12-17",
-      "checkedAt": "2026-12-17T00:19:06Z",
-      "expiresAt": "2026-12-20T00:19:06Z",
+      "checkedAt": "2026-12-17T04:24:26Z",
+      "expiresAt": "2026-12-20T04:24:26Z",
       "durationVaries": false,
       "metros": [],
       "sessionTimezone": null,
@@ -5609,6 +5638,7 @@
       "source": "le-research",
       "payIsBracket": true,
       "subject": "life",
+      "imageURL": "https://raw.githubusercontent.com/Andrewegao/r7w4n8-static/main/images/le-73aad69f-6ba6eac9c2.jpg",
       "logoURL": "https://raw.githubusercontent.com/Andrewegao/r7w4n8-static/main/logos/l-e-research-5d9924c03a.png"
     },
     {
@@ -5634,8 +5664,8 @@
       "listingKind": "study",
       "deadline": null,
       "dateAdded": "2026-12-17",
-      "checkedAt": "2026-12-17T00:19:06Z",
-      "expiresAt": "2026-12-20T00:19:06Z",
+      "checkedAt": "2026-12-17T04:24:26Z",
+      "expiresAt": "2026-12-20T04:24:26Z",
       "durationVaries": false,
       "metros": [],
       "sessionTimezone": null,
@@ -5644,6 +5674,7 @@
       "source": "le-research",
       "payIsBracket": true,
       "subject": "life",
+      "imageURL": "https://raw.githubusercontent.com/Andrewegao/r7w4n8-static/main/images/le-84430751-fea11e50c5.jpg",
       "logoURL": "https://raw.githubusercontent.com/Andrewegao/r7w4n8-static/main/logos/l-e-research-5d9924c03a.png"
     },
     {
@@ -5669,8 +5700,8 @@
       "listingKind": "study",
       "deadline": null,
       "dateAdded": "2026-12-17",
-      "checkedAt": "2026-12-17T00:19:06Z",
-      "expiresAt": "2026-12-20T00:19:06Z",
+      "checkedAt": "2026-12-17T04:24:26Z",
+      "expiresAt": "2026-12-20T04:24:26Z",
       "durationVaries": false,
       "metros": [
         "raleigh",
@@ -5682,6 +5713,7 @@
       "source": "le-research",
       "payIsBracket": false,
       "subject": "life",
+      "imageURL": "https://raw.githubusercontent.com/Andrewegao/r7w4n8-static/main/images/le-26f3e9e4-410c805f56.jpg",
       "logoURL": "https://raw.githubusercontent.com/Andrewegao/r7w4n8-static/main/logos/l-e-research-5d9924c03a.png"
     },
     {
@@ -5707,8 +5739,8 @@
       "listingKind": "study",
       "deadline": null,
       "dateAdded": "2026-12-17",
-      "checkedAt": "2026-12-17T00:19:06Z",
-      "expiresAt": "2026-12-20T00:19:06Z",
+      "checkedAt": "2026-12-17T04:24:26Z",
+      "expiresAt": "2026-12-20T04:24:26Z",
       "durationVaries": false,
       "metros": [],
       "sessionTimezone": null,
@@ -5718,6 +5750,7 @@
       "payIsBracket": false,
       "subject": "tech",
       "note": "You upload more than 100 photos of your own face. Ask how they are stored and used before you start.",
+      "imageURL": "https://raw.githubusercontent.com/Andrewegao/r7w4n8-static/main/images/le-094bb7ae-eddcbaf18a.jpg",
       "logoURL": "https://raw.githubusercontent.com/Andrewegao/r7w4n8-static/main/logos/l-e-research-5d9924c03a.png"
     },
     {
@@ -5743,8 +5776,8 @@
       "listingKind": "study",
       "deadline": null,
       "dateAdded": "2026-12-17",
-      "checkedAt": "2026-12-17T00:19:06Z",
-      "expiresAt": "2026-12-20T00:19:06Z",
+      "checkedAt": "2026-12-17T04:24:26Z",
+      "expiresAt": "2026-12-20T04:24:26Z",
       "durationVaries": false,
       "metros": [
         "philadelphia"
@@ -5755,6 +5788,7 @@
       "source": "le-research",
       "payIsBracket": false,
       "subject": "life",
+      "imageURL": "https://raw.githubusercontent.com/Andrewegao/r7w4n8-static/main/images/le-fb783afa-0ad7163056.jpg",
       "logoURL": "https://raw.githubusercontent.com/Andrewegao/r7w4n8-static/main/logos/l-e-research-5d9924c03a.png"
     },
     {
@@ -5780,8 +5814,8 @@
       "listingKind": "study",
       "deadline": null,
       "dateAdded": "2026-12-17",
-      "checkedAt": "2026-12-17T00:19:06Z",
-      "expiresAt": "2026-12-20T00:19:06Z",
+      "checkedAt": "2026-12-17T04:24:26Z",
+      "expiresAt": "2026-12-20T04:24:26Z",
       "durationVaries": false,
       "metros": [],
       "sessionTimezone": null,
@@ -5790,6 +5824,7 @@
       "source": "le-research",
       "payIsBracket": false,
       "subject": "games",
+      "imageURL": "https://raw.githubusercontent.com/Andrewegao/r7w4n8-static/main/images/le-105e2ded-37018e4966.jpg",
       "logoURL": "https://raw.githubusercontent.com/Andrewegao/r7w4n8-static/main/logos/l-e-research-5d9924c03a.png"
     },
     {
@@ -5815,8 +5850,8 @@
       "listingKind": "study",
       "deadline": null,
       "dateAdded": "2026-12-17",
-      "checkedAt": "2026-12-17T00:19:06Z",
-      "expiresAt": "2026-12-20T00:19:06Z",
+      "checkedAt": "2026-12-17T04:24:26Z",
+      "expiresAt": "2026-12-20T04:24:26Z",
       "durationVaries": false,
       "metros": [],
       "sessionTimezone": null,
@@ -5826,6 +5861,7 @@
       "subject": "life",
       "payLabel": "or more",
       "payIsBracket": false,
+      "imageURL": "https://raw.githubusercontent.com/Andrewegao/r7w4n8-static/main/images/le-06b4b08c-1ba4f4d779.jpg",
       "logoURL": "https://raw.githubusercontent.com/Andrewegao/r7w4n8-static/main/logos/l-e-research-5d9924c03a.png"
     }
   ]
